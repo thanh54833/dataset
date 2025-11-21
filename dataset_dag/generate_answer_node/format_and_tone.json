@@ -1,0 +1,9 @@
+[
+    {
+        "id": "GA_FT_001",
+        "description": "Kiểm tra định dạng và giọng văn cho câu trả lời về sữa Nan Optipro.",
+        "user_query": "Sữa Nan Optipro có những ưu điểm gì?",
+        "draft_content": "### Ưu điểm của sữa Nan Optipro\n- Protein Optipro dễ tiêu hóa\n- Chứa DHA, ARA cho trí não",
+        "product_info": [{"name": "Sữa Nan Optipro 1 850g", "price": "500,000đ"}]
+    }
+]

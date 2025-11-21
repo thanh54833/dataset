@@ -1,0 +1,20 @@
+[
+    {
+        "id": "SUP_HYBRID_001",
+        "description": "Hỏi về sữa cho bé biếng ăn và cách cải thiện.",
+        "user_query": "Bé nhà mình 6 tháng, biếng ăn quá. Shop tư vấn giúp mình loại sữa nào phù hợp và cách cải thiện tình trạng biếng ăn cho bé với.",
+        "expected_route": ["product_search", "web_search"]
+    },
+    {
+        "id": "SUP_HYBRID_002",
+        "description": "So sánh sản phẩm và hỏi thông tin liên quan.",
+        "user_query": "Kem chống hăm Sudocrem có tốt không? So sánh giúp mình với Bepanthen và cho mình biết cách dùng hiệu quả.",
+        "expected_route": ["product_search", "web_search"]
+    },
+    {
+        "id": "SUP_HYBRID_003",
+        "description": "Hỏi về sản phẩm cho một vấn đề và cách phòng ngừa.",
+        "user_query": "Con Cưng có bán gối chống trào ngược không và làm sao để giảm tình trạng này ở trẻ sơ sinh?",
+        "expected_route": ["product_search", "web_search"]
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "id": "SUP_PROD_001",
+        "description": "Kiểm tra câu hỏi về giá sản phẩm cụ thể.",
+        "user_query": "Sữa Nan Optipro số 1 giá bao nhiêu?",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_002",
+        "description": "Kiểm tra câu hỏi so sánh hai sản phẩm.",
+        "user_query": "So sánh sữa Friso Gold và Nan Optipro.",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_003",
+        "description": "Hỏi về một loại sản phẩm cho độ tuổi cụ thể.",
+        "user_query": "Shop có bán loại bỉm nào cho bé 3 tháng tuổi không?",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_004",
+        "description": "Hỏi về tình trạng còn hàng của một sản phẩm.",
+        "user_query": "Bên mình còn tã Huggies size M không?",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_005",
+        "description": "Yêu cầu tư vấn sản phẩm theo công dụng.",
+        "user_query": "Tư vấn giúp mình loại sữa nào giúp bé tăng cân tốt.",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_006",
+        "description": "Hỏi về đánh giá một sản phẩm cụ thể.",
+        "user_query": "Sữa bột Enfagrow A+ NeuroPro có tốt không?",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_007",
+        "description": "Hỏi về thành phần của một sản phẩm.",
+        "user_query": "Thành phần của sữa Aptamil là gì?",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_008",
+        "description": "Hỏi về chương trình khuyến mãi cho sản phẩm.",
+        "user_query": "Có khuyến mãi gì cho bỉm Merries không shop?",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_009",
+        "description": "Hỏi chung về một danh mục sản phẩm.",
+        "user_query": "Con Cưng có bán bình sữa không?",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_010",
+        "description": "Yêu cầu gợi ý sản phẩm tốt nhất cho một nhu cầu.",
+        "user_query": "Loại kem chống hăm nào tốt nhất cho trẻ sơ sinh?",
+        "expected_route": "product_search"
+    },
+    {
+        "id": "SUP_PROD_011",
+        "description": "Tìm kiếm sản phẩm theo độ tuổi và thương hiệu.",
+        "user_query": "Gợi ý đồ chơi cho bé 2 tuổi của hãng Fisher-Price.",
+        "expected_route": "product_search"
+    }
+]

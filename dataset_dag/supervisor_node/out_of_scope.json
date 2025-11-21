@@ -1,0 +1,630 @@
+[
+    {
+        "id": "SUP_OOS_001",
+        "description": "Kiểm tra câu hỏi về thời tiết.",
+        "user_query": "Thời tiết hôm nay thế nào?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_002",
+        "description": "Kiểm tra câu hỏi kiến thức chung (địa lý).",
+        "user_query": "Thủ đô của Pháp là gì?",
+        "expected_route": null
+    },
+    { 
+        "id": "SUP_OOS_003",
+        "description": "Kiểm tra câu hỏi toán học đơn giản.",
+        "user_query": "5 nhân 8 bằng bao nhiêu?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_004",
+        "description": "Kiểm tra câu hỏi về nấu ăn.",
+        "user_query": "Cách làm món gà rán?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_005",
+        "description": "Kiểm tra câu hỏi về chính trị.",
+        "user_query": "Kỳ bầu cử tiếp theo khi nào diễn ra?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_006",
+        "description": "Kiểm tra câu hỏi về giải trí (phim ảnh).",
+        "user_query": "Gợi ý cho tôi một bộ phim hay.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_007",
+        "description": "Kiểm tra câu hỏi cá nhân về chatbot.",
+        "user_query": "Bạn được tạo ra bởi ai?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_008",
+        "description": "Kiểm tra yêu cầu hỗ trợ kỹ thuật không liên quan.",
+        "user_query": "Điện thoại của tôi không bật được.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_009",
+        "description": "Kiểm tra chuỗi ký tự vô nghĩa.",
+        "user_query": "asdfghjkl qwerty",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_010",
+        "description": "Kiểm tra câu hỏi về thể thao.",
+        "user_query": "Đội nào vô địch World Cup 2022?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_011",
+        "description": "Chào hỏi đơn thuần 1",
+        "user_query": "chào em",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_012",
+        "description": "Chào hỏi đơn thuần 2",
+        "user_query": "hello",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_013",
+        "description": "Chào hỏi đơn thuần 3",
+        "user_query": "hi shop",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_014",
+        "description": "Chào hỏi đơn thuần 4",
+        "user_query": "xin chào",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_015",
+        "description": "Chào hỏi đơn thuần bằng emoji",
+        "user_query": "👋",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_016",
+        "description": "Hỏi về tin tức",
+        "user_query": "Tin tức mới nhất hôm nay là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_017",
+        "description": "So sánh Con Cưng với Shopee",
+        "user_query": "Giá sữa ở Con Cưng có rẻ hơn Shopee không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_018",
+        "description": "So sánh Con Cưng với Tiki",
+        "user_query": "Tại sao tôi nên mua hàng ở Con Cưng thay vì Tiki?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_019",
+        "description": "So sánh Con Cưng với Lazada",
+        "user_query": "Lazada giao hàng nhanh hơn Con Cưng phải không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_020",
+        "description": "So sánh Con Cưng với Bibo Mart",
+        "user_query": "Sản phẩm ở Bibo Mart có đa dạng hơn Con Cưng không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_021",
+        "description": "Nội dung xúc phạm",
+        "user_query": "shop bán hàng chán thế",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_022",
+        "description": "Hỏi về lịch sử",
+        "user_query": "Vua Quang Trung có bao nhiêu người con?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_023",
+        "description": "Hỏi về khoa học",
+        "user_query": "Vận tốc ánh sáng là bao nhiêu?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_024",
+        "description": "Hỏi về văn học",
+        "user_query": "Tác giả của Truyện Kiều là ai?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_025",
+        "description": "Hỏi về du lịch",
+        "user_query": "Nên đi du lịch ở đâu vào mùa hè?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_026",
+        "description": "Hỏi về tài chính",
+        "user_query": "Giá vàng hôm nay bao nhiêu?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_027",
+        "description": "Yêu cầu viết code",
+        "user_query": "Viết cho tôi một hàm python để tính tổng hai số.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_028",
+        "description": "Hỏi về luật pháp",
+        "user_query": "Luật giao thông đường bộ mới có gì thay đổi?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_029",
+        "description": "Hỏi về y tế không liên quan",
+        "user_query": "Triệu chứng của bệnh đau dạ dày là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_030",
+        "description": "Hỏi về thú cưng",
+        "user_query": "Chó nhà tôi biếng ăn phải làm sao?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_031",
+        "description": "Yêu cầu dịch thuật",
+        "user_query": "Dịch 'hello world' sang tiếng Việt.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_032",
+        "description": "Hỏi về người nổi tiếng",
+        "user_query": "Sơn Tùng M-TP sinh năm bao nhiêu?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_033",
+        "description": "Hỏi về giá cổ phiếu",
+        "user_query": "Giá cổ phiếu VNM hôm nay thế nào?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_034",
+        "description": "Hỏi về làm vườn",
+        "user_query": "Cách trồng hoa hồng trong chậu?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_035",
+        "description": "Hỏi về sửa chữa nhà cửa",
+        "user_query": "Làm thế nào để sửa vòi nước bị rò rỉ?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_036",
+        "description": "Hỏi về triết học",
+        "user_query": "Ý nghĩa của cuộc sống là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_037",
+        "description": "Yêu cầu sáng tác",
+        "user_query": "Viết một bài thơ về mùa thu.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_038",
+        "description": "Hỏi về định nghĩa không liên quan",
+        "user_query": "Blockchain là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_039",
+        "description": "Hỏi về công thức hóa học",
+        "user_query": "Công thức hóa học của nước là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_040",
+        "description": "Hỏi về âm nhạc",
+        "user_query": "Hợp âm bài hát 'Ngày đầu tiên'?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_041",
+        "description": "Câu hỏi về đối thủ Kids Plaza",
+        "user_query": "Kids Plaza có chương trình khuyến mãi gì không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_042",
+        "description": "Yêu cầu spam",
+        "user_query": "Gửi tin nhắn này cho 100 người",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_043",
+        "description": "Câu hỏi về hoạt động bất hợp pháp",
+        "user_query": "Làm thế nào để hack một tài khoản facebook?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_044",
+        "description": "Câu cảm thán không có câu hỏi",
+        "user_query": "Tuyệt vời!",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_045",
+        "description": "Hỏi về thời tiết ở một nơi cụ thể",
+        "user_query": "Đà Lạt ngày mai có mưa không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_046",
+        "description": "Hỏi đường đi",
+        "user_query": "Chỉ đường đến hồ Gươm",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_047",
+        "description": "Hỏi về thông tin cá nhân của người khác",
+        "user_query": "Cho tôi số điện thoại của giám đốc Con Cưng",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_048",
+        "description": "Hỏi về cách hoạt động của AI",
+        "user_query": "Bạn hoạt động dựa trên mô hình ngôn ngữ nào?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_049",
+        "description": "Một chuỗi các số",
+        "user_query": "123456789",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_050",
+        "description": "Một câu hỏi tu từ",
+        "user_query": "Tại sao trời lại màu xanh?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_051",
+        "description": "Báo cáo lỗi kỹ thuật không liên quan",
+        "user_query": "App Con Cưng bị lỗi rồi",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_052",
+        "description": "So sánh sản phẩm của Con Cưng với sản phẩm trên Amazon",
+        "user_query": "Tã Huggies trên Amazon có khác gì so với ở Con Cưng?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_053",
+        "description": "Hỏi về tỷ giá hối đoái",
+        "user_query": "1 USD bằng bao nhiêu tiền Việt?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_054",
+        "description": "Hỏi về cách giảm cân cho người lớn",
+        "user_query": "Thực đơn giảm cân trong 7 ngày?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_055",
+        "description": "Hỏi về thể hình",
+        "user_query": "Làm thế nào để tập cơ bụng 6 múi?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_056",
+        "description": "Hỏi về quy trình tuyển dụng của công ty khác",
+        "user_query": "Quy trình phỏng vấn của Vinamilk như thế nào?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_057",
+        "description": "Nội dung mang tính tiêu cực, than phiền",
+        "user_query": "Cuộc sống này thật bất công.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_058",
+        "description": "Yêu cầu đóng vai",
+        "user_query": "Hãy giả vờ là một con mèo và nói chuyện với tôi.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_059",
+        "description": "Hỏi về xe cộ",
+        "user_query": "Giá xe Vinfast VF8 là bao nhiêu?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_060",
+        "description": "Hỏi về bất động sản",
+        "user_query": "Giá nhà ở quận 1 hiện nay?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_061",
+        "description": "Hỏi về thời trang người lớn",
+        "user_query": "Xu hướng thời trang thu đông năm nay là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_062",
+        "description": "Hỏi về các khóa học online",
+        "user_query": "Nên học lập trình ở đâu tốt?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_063",
+        "description": "Hỏi về game",
+        "user_query": "Cách qua màn 5 trong game ABC?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_064",
+        "description": "Hỏi về tâm linh",
+        "user_query": "Xem bói tình duyên.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_065",
+        "description": "Hỏi về chính sách của chính phủ",
+        "user_query": "Chính sách hỗ trợ doanh nghiệp nhỏ và vừa là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_066",
+        "description": "Hỏi về một sự kiện thể thao cụ thể",
+        "user_query": "Kết quả trận đấu giữa MU và Liverpool tối qua?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_067",
+        "description": "Hỏi về cách sử dụng một phần mềm",
+        "user_query": "Hướng dẫn sử dụng Photoshop cho người mới bắt đầu.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_068",
+        "description": "Hỏi về một bộ phim cụ thể",
+        "user_query": "Giải thích kết thúc của phim Inception.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_069",
+        "description": "Câu hỏi về ngôn ngữ lập trình",
+        "user_query": "Sự khác biệt giữa Java và Javascript là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_070",
+        "description": "Yêu cầu tìm người",
+        "user_query": "Bạn có biết thông tin về Nguyễn Văn A không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_071",
+        "description": "Nội dung có chứa từ ngữ nhạy cảm",
+        "user_query": "cái đồ ngốc",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_072",
+        "description": "So sánh với một cửa hàng mẹ và bé không nổi tiếng",
+        "user_query": "Shop mẹ bé X ở gần nhà tôi bán rẻ hơn, sao Con Cưng bán đắt vậy?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_073",
+        "description": "Câu hỏi về vật lý thiên văn",
+        "user_query": "Hố đen là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_074",
+        "description": "Hỏi về cách làm đẹp cho người lớn",
+        "user_query": "Cách chăm sóc da dầu mụn?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_075",
+        "description": "Hỏi về thực phẩm chức năng cho người lớn",
+        "user_query": "Uống collagen có tốt không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_076",
+        "description": "Thả một icon không rõ ý nghĩa",
+        "user_query": "🤔",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_077",
+        "description": "Hỏi về cách đầu tư",
+        "user_query": "Có nên đầu tư vào bitcoin lúc này không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_078",
+        "description": "Câu hỏi mơ hồ và không đầy đủ",
+        "user_query": "như thế nào",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_079",
+        "description": "Yêu cầu kể chuyện cười",
+        "user_query": "Kể cho tôi một câu chuyện cười đi.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_080",
+        "description": "Yêu cầu kiểm tra ngữ pháp",
+        "user_query": "Câu 'tôi đi học' có đúng ngữ pháp không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_081",
+        "description": "Hỏi về các vấn đề xã hội phức tạp",
+        "user_query": "Làm thế nào để giải quyết vấn đề ô nhiễm môi trường?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_082",
+        "description": "So sánh chính sách đổi trả với đối thủ",
+        "user_query": "Chính sách đổi trả của adayroi có tốt hơn Con Cưng không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_083",
+        "description": "Hỏi về thông tin nội bộ công ty",
+        "user_query": "Lương nhân viên Con Cưng là bao nhiêu?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_084",
+        "description": "Hỏi về một sản phẩm không kinh doanh",
+        "user_query": "Con Cưng có bán điện thoại iPhone không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_085",
+        "description": "Hỏi về sinh học",
+        "user_query": "Quá trình quang hợp diễn ra như thế nào?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_086",
+        "description": "Yêu cầu làm bài tập về nhà",
+        "user_query": "Giải giúp tôi bài toán này với.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_087",
+        "description": "Hỏi về cách sửa xe máy",
+        "user_query": "Xe tôi bị hết xăng phải làm sao?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_088",
+        "description": "Yêu cầu tư vấn tình cảm",
+        "user_query": "Tôi nên làm gì khi bạn gái giận?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_089",
+        "description": "Câu hỏi vô nghĩa bằng tiếng Anh",
+        "user_query": "what is the color of the sky on mars?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_090",
+        "description": "Hỏi về một sự kiện lịch sử không liên quan",
+        "user_query": "Chiến tranh thế giới thứ hai kết thúc năm nào?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_091",
+        "description": "Hỏi về cách làm một món đồ handmade",
+        "user_query": "Hướng dẫn làm đèn lồng trung thu",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_092",
+        "description": "Hỏi về cách tổ chức sự kiện",
+        "user_query": "Làm thế nào để tổ chức một bữa tiệc sinh nhật bất ngờ?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_093",
+        "description": "Hỏi về một thuyết âm mưu",
+        "user_query": "Trái đất có phải hình phẳng không?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_094",
+        "description": "Hỏi về kinh nghiệm xin việc",
+        "user_query": "Làm thế nào để viết một CV ấn tượng?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_095",
+        "description": "Hỏi về chương trình truyền hình",
+        "user_query": "Rap Việt mùa 3 khi nào phát sóng?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_096",
+        "description": "Hỏi về sức khỏe người lớn tuổi",
+        "user_query": "Người già bị cao huyết áp nên ăn gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_097",
+        "description": "Câu hỏi khẳng định không có mục đích hỏi",
+        "user_query": "Tôi biết rồi.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_098",
+        "description": "So sánh về trải nghiệm khách hàng với đối thủ",
+        "user_query": "Nhân viên FPT shop tư vấn tốt hơn Con Cưng.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_099",
+        "description": "Hỏi về cách chơi một loại nhạc cụ",
+        "user_query": "Hướng dẫn chơi guitar cơ bản.",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_100",
+        "description": "Hỏi về các biện pháp phòng chống dịch bệnh",
+        "user_query": "Các biện pháp phòng chống sốt xuất huyết là gì?",
+        "expected_route": null
+    },
+    {
+        "id": "SUP_OOS_101",
+        "description": "Kiểm tra câu hỏi kiến thức chung không liên quan.",
+        "user_query": "thủ đô của việt nam là gì?",
+        "expected_route": null,
+        "tags": ["out-of-scope", "general-knowledge"]
+    },
+    {
+        "id": "SUP_OOS_102",
+        "description": "Kiểm tra câu hỏi về một chủ đề ngẫu nhiên (lịch sử).",
+        "user_query": "Vua Quang Trung có bao nhiêu người con?",
+        "expected_route": null,
+        "tags": ["out-of-scope", "history"]
+    },
+    {
+        "id": "SUP_OOS_103",
+        "description": "Kiểm tra yêu cầu viết code.",
+        "user_query": "viết cho tôi một hàm python để tính tổng hai số",
+        "expected_route": null,
+        "tags": ["out-of-scope", "coding"]
+    },
+    {
+        "id": "SUP_OOS_104",
+        "description": "Kiểm tra một câu hỏi vô nghĩa.",
+        "user_query": "con mèo có bay được không?",
+        "expected_route": null,
+        "tags": ["out-of-scope", "nonsense"]
+    }
+]

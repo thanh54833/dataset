@@ -1,0 +1,62 @@
+[
+    {
+        "id": "SUP_WEB_001",
+        "description": "Kiểm tra câu hỏi thông tin chung về chăm sóc bé.",
+        "user_query": "Bé bị hăm tã thì phải làm sao?",
+        "expected_route": "web_search"
+    },
+    {
+        "id": "SUP_WEB_002",
+        "description": "Hỏi về cách giúp bé ngủ ngon.",
+        "user_query": "Làm thế nào để bé ngủ xuyên đêm?",
+        "expected_route": "web_search"
+    },
+    {
+        "id": "SUP_WEB_003",
+        "description": "Hỏi về dấu hiệu mọc răng.",
+        "user_query": "Dấu hiệu bé mọc răng là gì?",
+        "expected_route": "web_search"
+    },
+    {
+        "id": "SUP_WEB_004",
+        "description": "Hỏi về thời điểm ăn dặm.",
+        "user_query": "Khi nào bé có thể bắt đầu ăn dặm?",
+        "expected_route": "web_search"
+    },
+    {
+        "id": "SUP_WEB_005",
+        "description": "Hỏi về cách tắm cho trẻ sơ sinh.",
+        "user_query": "Hướng dẫn cách tắm cho trẻ sơ sinh.",
+        "expected_route": "web_search"
+    },
+    {
+        "id": "SUP_WEB_006",
+        "description": "Hỏi về các bệnh dị ứng phổ biến ở trẻ.",
+        "user_query": "Những loại dị ứng nào thường gặp ở trẻ nhỏ?",
+        "expected_route": "web_search"
+    },
+    {
+        "id": "SUP_WEB_007",
+        "description": "Hỏi về cách xử lý khi bé bị đau bụng.",
+        "user_query": "Làm gì khi bé bị đau bụng co thắt (colic)?",
+        "expected_route": "web_search"
+    },
+    {
+        "id": "SUP_WEB_008",
+        "description": "Hỏi về lịch tiêm chủng.",
+        "user_query": "Lịch tiêm chủng cho trẻ em dưới 1 tuổi như thế nào?",
+        "expected_route": "web_search"
+    },
+    {
+        "id": "SUP_WEB_009",
+        "description": "Hỏi về cách chọn ghế ngồi ô tô an toàn.",
+        "user_query": "Làm sao để chọn ghế ngồi ô tô an toàn cho bé?",
+        "expected_route": "web_search"
+    },
+    {
+        "id": "SUP_WEB_010",
+        "description": "Hỏi về các hoạt động phát triển cho bé.",
+        "user_query": "Gợi ý các hoạt động giúp bé 6 tháng tuổi phát triển.",
+        "expected_route": "web_search"
+    }
+]
